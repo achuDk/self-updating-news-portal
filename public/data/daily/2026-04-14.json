@@ -1,0 +1,18 @@
+{
+  "date": "2026-04-14",
+  "articles": [
+    {
+      "id": "20260414-001",
+      "title": "国内大模型集体降价：百度文心一言 API 价格下调 80%",
+      "summary": "继阿里通义千问之后，百度、腾讯、字节跳动相继宣布大幅下调大模型 API 价格，行业进入激烈的价格竞争阶段。",
+      "content": "<p>国内大模型市场掀起新一轮价格战。</p>",
+      "category": "industry",
+      "tags": ["AIGC", "多模态"],
+      "source": "36氪",
+      "sourceUrl": "https://36kr.com/p/ai-price-war-2026",
+      "coverImage": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=800&q=80",
+      "publishDate": "2026-04-14",
+      "sortOrder": 1
+    }
+  ]
+}

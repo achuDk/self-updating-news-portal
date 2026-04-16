@@ -1,0 +1,44 @@
+{
+  "date": "2026-04-15",
+  "articles": [
+    {
+      "id": "20260415-001",
+      "title": "Waymo 自动驾驶出租车服务扩展至全美 10 个城市",
+      "summary": "Waymo 宣布其无人驾驶出租车服务 Waymo One 正式扩展至纽约、芝加哥等 5 个新城市，覆盖人口超过 5000 万。这是自动驾驶商业化进程中的重要里程碑。",
+      "content": "<p>Alphabet 旗下自动驾驶公司 <strong>Waymo</strong> 今日宣布，其无人驾驶出租车服务 Waymo One 已扩展至全美 10 个主要城市。</p>",
+      "category": "industry",
+      "tags": ["自动驾驶", "Google"],
+      "source": "Waymo Blog",
+      "sourceUrl": "https://waymo.com/blog/expansion-2026",
+      "coverImage": "https://images.unsplash.com/photo-1549317661-bd32c8ce0afa?w=800&q=80",
+      "publishDate": "2026-04-15",
+      "sortOrder": 1
+    },
+    {
+      "id": "20260415-002",
+      "title": "Midjourney V7 发布：AI 生图达到 CGI 级别真实感",
+      "summary": "Midjourney 正式发布 V7 版本，首次实现了与专业 CGI 渲染难以区分的图像质量。",
+      "content": "<p>Midjourney 今日发布了其图像生成模型的 <strong>V7 版本</strong>。</p>",
+      "category": "tools",
+      "tags": ["Midjourney", "AIGC"],
+      "source": "Midjourney",
+      "sourceUrl": "https://midjourney.com/v7",
+      "coverImage": "https://images.unsplash.com/photo-1614729939124-032d1e6c9945?w=800&q=80",
+      "publishDate": "2026-04-15",
+      "sortOrder": 2
+    },
+    {
+      "id": "20260415-003",
+      "title": "计算机视觉新突破：无需标注数据的自监督模型性能首次超越监督学习",
+      "summary": "牛津大学研究团队提出的 VisionFM 模型，在零标注数据的条件下首次超越了监督学习模型。",
+      "content": "<p>牛津大学视觉几何组今日发表了一篇引发广泛关注的论文。</p>",
+      "category": "cv",
+      "tags": ["Transformer", "开源"],
+      "source": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2026.12345",
+      "coverImage": "https://images.unsplash.com/photo-1504639725590-34d0984388bd?w=800&q=80",
+      "publishDate": "2026-04-15",
+      "sortOrder": 3
+    }
+  ]
+}

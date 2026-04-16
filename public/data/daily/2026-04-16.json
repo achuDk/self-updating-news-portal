@@ -1,0 +1,109 @@
+{
+  "date": "2026-04-16",
+  "articles": [
+    {
+      "id": "20260416-001",
+      "title": "GPT-5 正式发布：多模态推理能力大幅提升，支持实时视频理解",
+      "summary": "OpenAI 今日正式发布 GPT-5 模型，在多模态推理、代码生成和长文本理解方面均有显著提升。新模型首次支持实时视频流理解，能够对直播画面进行即时分析和交互式问答，标志着大语言模型迈入全新阶段。",
+      "content": "<p>OpenAI 于今日正式发布了备受期待的 <strong>GPT-5</strong> 模型，这是继 GPT-4o 之后的又一次重大升级。此次发布的新模型在多个核心能力上实现了质的飞跃。</p><h2>核心升级亮点</h2><p>GPT-5 的主要突破集中在以下几个方面：</p><ul><li><strong>实时视频理解：</strong>首次支持对视频流的实时分析，用户可以将摄像头画面直接传输给模型，获得即时解读和交互问答。</li><li><strong>深度推理能力：</strong>在 MATH-500 基准测试中达到 96.2% 的准确率，较 GPT-4o 提升了 12 个百分点。</li><li><strong>超长上下文：</strong>支持 256K token 的上下文窗口，可以轻松处理整本书籍或大型代码库。</li><li><strong>工具调用增强：</strong>支持同时调用最多 32 个外部工具，且具备自主规划和执行多步骤任务的能力。</li></ul><p>OpenAI CEO Sam Altman 在发布会上表示：\"GPT-5 不仅仅是更大、更快的模型，它代表着我们对通用人工智能理解的一次根本性跃进。\"</p><h2>定价与可用性</h2><p>GPT-5 将率先向 ChatGPT Plus 和 Team 用户开放，API 定价为输入 $10/M tokens、输出 $30/M tokens。企业版和 Enterprise 版本将在未来两周内逐步上线。</p><p>业内分析人士认为，GPT-5 的发布将进一步加速 AI 在医疗、教育、科研等领域的深度应用，同时也对竞争对手形成了巨大压力。</p>",
+      "category": "llm",
+      "tags": ["OpenAI", "GPT", "多模态", "Agent"],
+      "source": "OpenAI Blog",
+      "sourceUrl": "https://openai.com/blog/gpt-5",
+      "coverImage": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&q=80",
+      "publishDate": "2026-04-16",
+      "sortOrder": 1
+    },
+    {
+      "id": "20260416-002",
+      "title": "Google DeepMind 发布 Gemini 3.0：原生多模态推理领跑行业",
+      "summary": "Google DeepMind 宣布推出 Gemini 3.0 系列模型，包括 Ultra、Pro 和 Flash 三个版本。新模型采用全新的混合专家架构，在视觉推理和科学计算任务中超越所有竞争对手。",
+      "content": "<p>Google DeepMind 今日宣布推出 <strong>Gemini 3.0</strong> 系列模型。该系列包含 Ultra（旗舰）、Pro（通用）和 Flash（轻量高速）三个版本，全面覆盖不同应用场景。</p><h2>技术突破</h2><p>Gemini 3.0 采用了全新设计的 <strong>Mixture of Experts (MoE)</strong> 架构，每次推理仅激活总参数的 20%，在保持顶尖性能的同时大幅降低了计算成本。</p><p>在多项权威基准测试中，Gemini 3.0 Ultra 的表现令人瞩目：</p><ul><li>MMLU 综合得分 <strong>92.4%</strong>，创历史新高</li><li>数学推理（GSM8K）准确率 <strong>97.8%</strong></li><li>图像理解（VQAv2）达到 <strong>89.1%</strong></li></ul><h2>开发者生态</h2><p>Gemini 3.0 已全面集成到 Google Cloud Vertex AI 平台，开发者可以通过统一 API 调用所有版本。此外，Google 还发布了配套的微调工具包和评估框架。</p>",
+      "category": "llm",
+      "tags": ["Google", "多模态", "Transformer"],
+      "source": "Google AI Blog",
+      "sourceUrl": "https://blog.google/technology/ai/gemini-3",
+      "coverImage": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=800&q=80",
+      "publishDate": "2026-04-16",
+      "sortOrder": 2
+    },
+    {
+      "id": "20260416-003",
+      "title": "Anthropic 推出 Claude 4 Opus：Agent 能力实现突破性进展",
+      "summary": "Anthropic 发布 Claude 4 系列，其旗舰模型 Opus 在自主任务执行和长期规划能力上取得了突破性进展。新模型可以自主完成跨越数小时的复杂工作流，安全对齐水平创行业新高。",
+      "content": "<p>Anthropic 今日发布了 <strong>Claude 4</strong> 系列模型。其中旗舰版本 Claude 4 Opus 在 Agent 能力方面实现了从量变到质变的飞跃。</p><h2>Agent 能力突破</h2><p>Claude 4 Opus 的核心亮点在于其 <strong>Extended Thinking（扩展思考）</strong>机制。模型可以在执行复杂任务时进行长达数小时的持续推理，自主分解任务、制定计划、执行并验证结果。</p><p>在内部测试中，Claude 4 Opus 成功完成了以下挑战：</p><ul><li>独立完成一个中等规模的 Web 应用开发（从需求分析到部署）</li><li>对 1000+ 页的法律文档进行全面审查并生成结构化报告</li><li>自主设计和执行科学实验的数据分析流程</li></ul><h2>安全对齐</h2><p>Anthropic 在安全方面投入了大量精力，Claude 4 的有害输出率较上一代降低了 78%，同时在创意写作和专业知识方面的能力不降反升。</p>",
+      "category": "llm",
+      "tags": ["Claude", "Agent", "安全对齐"],
+      "source": "Anthropic Research",
+      "sourceUrl": "https://anthropic.com/research/claude-4",
+      "coverImage": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=800&q=80",
+      "publishDate": "2026-04-16",
+      "sortOrder": 3
+    },
+    {
+      "id": "20260416-004",
+      "title": "特斯拉 Optimus Gen 3 机器人开始在工厂执行复杂装配任务",
+      "summary": "特斯拉宣布其第三代 Optimus 人形机器人已在弗里蒙特工厂投入实际生产线。Gen 3 机器人可以独立完成精密零部件装配，操作精度达到 0.1mm 级别。",
+      "content": "<p>特斯拉于今日宣布，其第三代 <strong>Optimus 人形机器人</strong> 已正式在弗里蒙特工厂的电池组装产线投入使用。这是人形机器人首次在大规模工业生产中承担关键装配任务。</p>",
+      "category": "robotics",
+      "tags": ["机器人", "OpenAI", "AIGC"],
+      "source": "Tesla News",
+      "sourceUrl": "https://tesla.com/optimus-gen3",
+      "coverImage": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=800&q=80",
+      "publishDate": "2026-04-16",
+      "sortOrder": 4
+    },
+    {
+      "id": "20260416-005",
+      "title": "Stability AI 发布 Stable Diffusion 4：4K 图像生成仅需 3 秒",
+      "summary": "Stability AI 推出 Stable Diffusion 4，新模型采用 DiT 架构，可在消费级 GPU 上在 3 秒内生成 4K 分辨率图像，文字渲染能力也得到了根本性解决。",
+      "content": "<p>Stability AI 今日发布了 <strong>Stable Diffusion 4</strong>，这是开源图像生成领域的一次重要里程碑。</p>",
+      "category": "tools",
+      "tags": ["Stable Diffusion", "开源", "AIGC"],
+      "source": "Stability AI Blog",
+      "sourceUrl": "https://stability.ai/sd4",
+      "coverImage": "https://images.unsplash.com/photo-1547036967-23d11aacaee0?w=800&q=80",
+      "publishDate": "2026-04-16",
+      "sortOrder": 5
+    },
+    {
+      "id": "20260416-006",
+      "title": "Nature 封面：AI 辅助发现全新抗生素候选分子，有效对抗超级细菌",
+      "summary": "MIT 和哈佛联合研究团队利用 AI 驱动的分子筛选平台，从 1200 万候选分子中发现了两类全新抗生素化合物。",
+      "content": "<p>《Nature》杂志今日以封面文章形式发表了一项突破性研究成果。</p>",
+      "category": "research",
+      "tags": ["强化学习", "开源"],
+      "source": "Nature",
+      "sourceUrl": "https://nature.com/articles/ai-antibiotics-2026",
+      "coverImage": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=800&q=80",
+      "publishDate": "2026-04-16",
+      "sortOrder": 6
+    },
+    {
+      "id": "20260416-007",
+      "title": "英伟达发布 Blackwell Ultra GPU：AI 训练性能提升 4 倍",
+      "summary": "英伟达在 GTC 2026 上发布了 Blackwell Ultra GPU 架构，单卡 AI 训练性能是上一代 H100 的 4 倍。",
+      "content": "<p>英伟达 CEO 黄仁勋在 <strong>GTC 2026</strong> 大会上正式发布了新一代 <strong>Blackwell Ultra GPU</strong>。</p>",
+      "category": "industry",
+      "tags": ["芯片", "训练优化"],
+      "source": "NVIDIA Blog",
+      "sourceUrl": "https://nvidia.com/blackwell-ultra",
+      "coverImage": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
+      "publishDate": "2026-04-16",
+      "sortOrder": 7
+    },
+    {
+      "id": "20260416-008",
+      "title": "Meta 开源 Llama 4：400B 参数模型可在消费级硬件本地运行",
+      "summary": "Meta 正式开源 Llama 4 系列模型，通过先进的量化技术，400B 旗舰模型可以在 RTX 4090 上流畅运行。",
+      "content": "<p>Meta 于今日正式开源了 <strong>Llama 4</strong> 系列大语言模型。</p>",
+      "category": "llm",
+      "tags": ["Llama", "开源", "推理加速"],
+      "source": "Meta AI Blog",
+      "sourceUrl": "https://ai.meta.com/llama4",
+      "coverImage": "https://images.unsplash.com/photo-1555255707-c07966088b7b?w=800&q=80",
+      "publishDate": "2026-04-16",
+      "sortOrder": 8
+    }
+  ]
+}

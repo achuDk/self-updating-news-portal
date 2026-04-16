@@ -1,0 +1,101 @@
+.date-filter {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+/* 粒度切换标签 */
+.date-filter-tabs {
+  display: flex;
+  gap: var(--space-1);
+  padding: var(--space-1);
+  background: var(--color-bg-tertiary);
+  border-radius: var(--radius-md);
+}
+
+.date-filter-tab {
+  flex: 1;
+  padding: var(--space-2) var(--space-3);
+  font-size: var(--text-sm);
+  font-weight: var(--font-medium);
+  color: var(--color-text-tertiary);
+  border-radius: var(--radius-sm);
+  transition: all var(--duration-fast) var(--ease-out);
+  text-align: center;
+}
+
+.date-filter-tab:hover {
+  color: var(--color-text-primary);
+}
+
+.date-filter-tab.active {
+  background: var(--color-bg-card);
+  color: var(--color-text-primary);
+  box-shadow: var(--shadow-sm);
+}
+
+/* 日期输入 */
+.date-filter-input-wrapper {
+  position: relative;
+}
+
+.date-filter-date-input {
+  width: 100%;
+  height: 40px;
+  padding: 0 var(--space-4);
+  background: var(--color-bg-tertiary);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  font-size: var(--text-sm);
+  color: var(--color-text-primary);
+  cursor: pointer;
+  transition: border-color var(--duration-fast);
+}
+
+.date-filter-date-input:focus {
+  border-color: var(--color-accent-start);
+}
+
+/* 选项列表 */
+.date-filter-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.date-filter-option {
+  padding: var(--space-2) var(--space-3);
+  background: var(--color-bg-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+  transition: all var(--duration-fast) var(--ease-out);
+}
+
+.date-filter-option:hover {
+  border-color: var(--color-border-hover);
+  color: var(--color-text-primary);
+}
+
+.date-filter-option.active {
+  background: var(--color-accent-soft);
+  border-color: var(--color-accent-start);
+  color: var(--color-accent-start);
+  font-weight: var(--font-medium);
+}
+
+.date-filter-empty {
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+  padding: var(--space-4);
+  text-align: center;
+  width: 100%;
+}
+
+@media (max-width: 480px) {
+  .date-filter-tab {
+    font-size: var(--text-xs);
+    padding: var(--space-2);
+  }
+}

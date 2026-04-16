@@ -1,0 +1,40 @@
+{
+  "lastUpdated": "2026-04-16T15:00:00+08:00",
+  "categories": [
+    { "id": "llm", "name": "大语言模型", "icon": "🤖" },
+    { "id": "cv", "name": "计算机视觉", "icon": "👁️" },
+    { "id": "robotics", "name": "机器人", "icon": "🦾" },
+    { "id": "industry", "name": "产业动态", "icon": "🏭" },
+    { "id": "research", "name": "学术研究", "icon": "📝" },
+    { "id": "tools", "name": "AI 工具", "icon": "🛠️" }
+  ],
+  "tags": [
+    { "name": "OpenAI", "count": 42 },
+    { "name": "GPT", "count": 38 },
+    { "name": "多模态", "count": 25 },
+    { "name": "Transformer", "count": 22 },
+    { "name": "Google", "count": 20 },
+    { "name": "开源", "count": 18 },
+    { "name": "AIGC", "count": 17 },
+    { "name": "机器人", "count": 15 },
+    { "name": "自动驾驶", "count": 14 },
+    { "name": "Agent", "count": 13 },
+    { "name": "Claude", "count": 12 },
+    { "name": "Llama", "count": 11 },
+    { "name": "Stable Diffusion", "count": 10 },
+    { "name": "Midjourney", "count": 9 },
+    { "name": "训练优化", "count": 8 },
+    { "name": "推理加速", "count": 7 },
+    { "name": "数据标注", "count": 6 },
+    { "name": "强化学习", "count": 5 },
+    { "name": "芯片", "count": 5 },
+    { "name": "安全对齐", "count": 4 }
+  ],
+  "availableDates": [
+    "2026-04-16", "2026-04-15", "2026-04-14", "2026-04-13", "2026-04-12",
+    "2026-04-11", "2026-04-10", "2026-04-09", "2026-04-08", "2026-04-07"
+  ],
+  "availableMonths": ["2026-04", "2026-03"],
+  "availableYears": ["2026"],
+  "totalArticles": 156
+}

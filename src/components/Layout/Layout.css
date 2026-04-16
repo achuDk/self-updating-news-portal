@@ -1,0 +1,36 @@
+.layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.layout-main {
+  flex: 1;
+  padding-top: var(--space-8);
+  padding-bottom: var(--space-8);
+}
+
+/* 主内容 + 侧边栏布局（在页面中使用） */
+.page-with-sidebar {
+  display: flex;
+  gap: var(--space-8);
+  align-items: flex-start;
+}
+
+.page-content {
+  flex: 1;
+  min-width: 0;
+}
+
+@media (max-width: 1024px) {
+  .page-with-sidebar {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 768px) {
+  .layout-main {
+    padding-top: var(--space-6);
+    padding-bottom: var(--space-6);
+  }
+}
